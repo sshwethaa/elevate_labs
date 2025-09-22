@@ -1,0 +1,11 @@
+customer_id,name,age,gender,country,signup_date,last_purchase,spending
+101,John Smith,29.0,Male,USA,01-05-2020,2020/12/15,250.0
+102,Sarah Johnson,,Female,United States,2020-06-12,15-01-2021,300.0
+103,Michael Brown,35.0,Male,us,2020/07/20,2021-02-10,
+104,Ana García,28.0,F,Spain,20-08-2020,2020/09/15,150.0
+105,,42.0,Male,España,2020-09-25,2021-01-05,400.0
+106,David Lee,29.0,Male,USA,2020/10/10,2021-02-20,250.0
+106,David Lee,29.0,Male,USA,2020/10/10,2021-02-20,250.0
+107,Linda Wang,,Female,China,11-11-2020,2021-03-01,200.0
+108,Tom Harris,31.0,Male,,2020/12/01,2021-03-15,180.0
+109,Emma Wilson,25.0,Female,UK,2021-01-05,2021-04-01,220.0
